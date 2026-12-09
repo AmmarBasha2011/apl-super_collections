@@ -1,20 +1,20 @@
 {
-  "name": "super_collections",
-  "package": "super_collections",
-  "version": "1.0.0",
-  "title": "مكتبة super_collections — مكتبة super_collections للغة APL للغة APL",
-  "description": "مكتبة super_collections للغة APL. كلمات عربية للغة APL تلف حزمة super_collections.",
-  "entry": "super_collections_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "super_collections"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "super_collections"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-super_collections"
+ "name": "super_collections",
+ "package": "super_collections",
+ "version": "1.0.0",
+ "title": "مكتبة super_collections للغة APL",
+ "description": "مكتبة super_collections للغة APL. كلمات عربية للغة APL تلف حزمة super_collections.",
+ "entry": "super_collections_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "super_collections"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "super_collections"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-super_collections"
 }
