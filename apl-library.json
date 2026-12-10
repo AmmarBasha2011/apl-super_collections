@@ -3,7 +3,7 @@
  "package": "super_collections",
  "version": "1.0.0",
  "title": "مكتبة super_collections للغة APL",
- "description": "مكتبة super_collections للغة APL. كلمات عربية للغة APL تلف حزمة super_collections.",
+ "description": "مجموعات وترميز JSON موسّع بأسماء عربية: الرفوف والتشفير.",
  "entry": "super_collections_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
